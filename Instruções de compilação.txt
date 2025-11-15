@@ -1,0 +1,13 @@
+Instruções de compilação:
+
+Todo o programa funciona por linhas de comando e possui um menu interativo para selecionar opções.
+
+1 - Selecione a opção de "Gerar chave pública e privada"
+    - Digite dois valores primos - a multiplicação entre eles precisa ser maior ou igual a 28(valor de n) para funcionar.
+
+2 - Volte ao menu e selecione a opção "Assinar mensagem"
+   - Digite uma mensagem que você queira assinar e depois forneça a chave privada gerada na primeira etapa
+
+3 - Volte ao menu mais uma vez e seleciona a opção "Verificar assinatura"
+   - Escreva a mensagem que você assinou. Após isso, forneça a chave pública gerada na primeira etapa.
+   - OBS: caso a chave seja correta e a mensagem seja diferente, a assinatura será inválida visto que houve alteração na mensagem. Caso a mensagem esteja correta e a assinatura errada, sera inválido.
